@@ -54,7 +54,11 @@ seaborn
    - `fraud_detection.py` - Main Streamlit application
    - `fraud_detection_pipeline.pkl` - Pre-trained ML model
    - `analysis_model.ipynb` - Model development notebook
-   - `AIML Dataset.csv` - Training dataset
+
+4. **Dataset Requirements**
+   - The training dataset (`AIML Dataset.csv`) is not included in the repository due to size constraints (470MB)
+   - You can obtain a similar fraud detection dataset from sources like Kaggle or generate synthetic data
+   - The model is already trained and ready to use without the original dataset
 
 ## 💻 Usage
 
@@ -122,9 +126,11 @@ fraud-detection/
 ├── fraud_detection.py          # Main Streamlit application
 ├── fraud_detection_pipeline.pkl # Trained ML model
 ├── analysis_model.ipynb        # Model development and analysis
-├── AIML Dataset.csv           # Training dataset
+├── .gitignore                 # Git ignore file
 └── README.md                  # Project documentation
 ```
+
+**Note**: The training dataset (`AIML Dataset.csv`) is excluded from the repository due to GitHub's file size limitations.
 
 ## 🔍 Model Development
 
