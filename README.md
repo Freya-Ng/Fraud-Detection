@@ -157,14 +157,6 @@ The model development process is documented in `analysis_model.ipynb` and includ
 4. Push to the branch (`git push origin feature/improvement`)
 5. Create a Pull Request
 
-## 📄 License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
-
-## 📞 Support
-
-For questions or support, please open an issue in the repository or contact the development team.
-
 ---
 
 **Note**: This system is designed for educational and demonstration purposes. For production use in financial institutions, additional security measures, compliance checks, and regulatory approvals may be required.
